@@ -168,8 +168,8 @@
 	"Replay - Loading Progress"
 	{
 		"#format"	"progress:.1f"
-		"en"		"{grey}Loading replay: {progress}%%%% complete"
-		"ko"		"{grey}리플레이 불러오는 중: {progress}%%%% 완료"
+		"en"		"{grey}Loading replay: {progress}%% complete"
+		"ko"		"{grey}리플레이 불러오는 중: {progress}%% 완료"
 	}
 	"Replay - Loading Completed"
 	{
