@@ -21,7 +21,7 @@ BaseRequest::~BaseRequest()
 		SurfPlayer *player = g_pSurfPlayerManager->ToPlayer(this->userID);
 		if (player)
 		{
-			player->languageService->PrintChat(true, false, this->invalidateReasonLocalized.c_str());
+			player->PrintChat(true, false, "%s", this->invalidateReasonLocalized.c_str());
 		}
 	}
 }
